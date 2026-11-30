@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-cache-warm"
+version = "0.1.0"
+description = "Pre-creates and warms the local cache directory"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = []
+
+[tool.comfy]
+PublisherId = "viktor33z"
+DisplayName = "Cache Warm"
+Icon = ""
+
+[project.urls]
+Repository = "https://github.com/viktor33z/comfyui-cache-warm"
